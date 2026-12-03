@@ -1,0 +1,8 @@
+{
+  "name": " Bot Architect",
+  "description": "A robust Telegram bot framework featuring advanced command handling and automated error management for reliable performance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
